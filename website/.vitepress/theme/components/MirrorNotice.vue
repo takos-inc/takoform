@@ -18,7 +18,7 @@ withDefaults(
   >
     <p>
       {{ normative ? `Normative specification (takoform.com/v1, English):` : `Informative walkthrough (takoform.com/v1, English):` }}
-      <a v-if="url" :href="url"><code>{{ source }}</code></a>
+      <a v-if="url" :href="url" target="_blank" rel="noopener"><code>{{ source }}</code></a>
       <code v-else>{{ source }}</code>
       <template v-if="!normative"> — illustrative only.</template>
     </p>
