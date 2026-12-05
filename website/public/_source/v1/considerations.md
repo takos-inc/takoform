@@ -1,6 +1,6 @@
 # Takoform v1: Considerations and References
 
-Status: Editor's Draft, 2026-12-03. Sections 1, 2, 4.2, and 5 are informative.
+Status: Stable (Frozen), 2026-12-05. Sections 1, 2, 4.2, and 5 are informative.
 Sections 3 and 4.1 are normative. The [Overview](README.md) defines the
 requirements language ([Section 2.1](README.md#21-requirements-language)),
 terms, and notation used here.
@@ -268,3 +268,8 @@ This section is informative.
   `ExactUrl`-only Payment Methods with explicit `Offering.acceptedMethods`,
   unified `SafeBrowserUrl` validation, per-kind `UsageRecord` and
   `OperationSettlement` types, and strict CI freeze-history verification.
+- 2026-12-05: Froze the four Core normative documents (Overview and
+  Conventions, Core Protocol, Authoring Contracts, and Considerations and
+  References) for `takoform.com/v1` and decoupled Authoring Contracts from
+  draft Settlement field and route literals; the optional Settlement Profile
+  remains Editor's Draft pending live payment-rail validation.

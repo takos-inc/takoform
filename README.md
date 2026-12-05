@@ -86,9 +86,11 @@ requested, returns `204 No Content` with zero new generation and zero charge
 
 ## Specification
 
-All five normative documents in `spec/v1/` are Editor's Drafts being validated
-against independent real Host and live payment-rail implementations before
-freezing together for v1.
+The four Core normative documents in `spec/v1/` (Overview and Conventions,
+Core Protocol, Authoring Contracts, and Considerations and References) are
+Stable and Frozen for `takoform.com/v1`. The optional Settlement Profile
+remains an Editor's Draft pending live payment-rail validation before its
+v1 freeze.
 
 Core requires ten routes (`GET /.well-known/takoform`, `GET {root}/me`,
 `GET {root}/forms`, Resource CRUD on `{root}/resources` and
@@ -128,11 +130,11 @@ mechanics live inside Payment Method specifications under
 
 | Document | Scope | Maturity |
 | --- | --- | --- |
-| [Overview and Conventions](spec/v1/README.md) | Terms, notation, exact URLs, operational model, conformance classes, extensibility, versioning | Editor's Draft |
-| [Core Protocol](spec/v1/http.md) | Discovery, `GET /me`, 4-route direct login, Forms catalog, Resources, 3-state Operations, idempotency, private inputs, 13 problem types | Editor's Draft |
+| [Overview and Conventions](spec/v1/README.md) | Terms, notation, exact URLs, operational model, conformance classes, extensibility, versioning | Stable (Frozen) |
+| [Core Protocol](spec/v1/http.md) | Discovery, `GET /me`, 4-route direct login, Forms catalog, Resources, 3-state Operations, idempotency, private inputs, 13 problem types | Stable (Frozen) |
 | [Settlement Profile](spec/v1/settlement.md) | Optional Offerings, billing summary, Principal-scoped standing and timed Allowances, decimal prices, tax and refund policy, usage ledger, exit protection, Payment Method authoring | Editor's Draft (live rail validation pending) |
-| [Authoring Contracts](spec/v1/authoring.md) | Requirements for Form, Interface, and Meter specifications | Editor's Draft |
-| [Considerations and References](spec/v1/considerations.md) | Security, privacy, Core registries, 13 Core problem types, references (Sections 3 and 4.1 normative) | Editor's Draft |
+| [Authoring Contracts](spec/v1/authoring.md) | Requirements for Form, Interface, and Meter specifications | Stable (Frozen) |
+| [Considerations and References](spec/v1/considerations.md) | Security, privacy, Core registries, 13 Core problem types, references (Sections 3 and 4.1 normative) | Stable (Frozen) |
 | [Examples](spec/v1/examples.md) | End-to-end Core and Settlement walkthroughs | Informative |
 
 Normative file digests are recorded in [`spec/v1.freeze.json`](spec/v1.freeze.json).

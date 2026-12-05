@@ -1,21 +1,24 @@
 # Takoform v1: Overview and Conventions
 
-Status: Editor's Draft, 2026-12-03. This document introduces the Takoform
+Status: Stable (Frozen), 2026-12-05. This document introduces the Takoform
 protocol, defines the terms and notation used by every part of the
 specification, and states what it means to conform.
 
 ## Status of This Document
 
-This is an Editor's Draft of version 1 of the Takoform protocol. It has not
-been published as a stable specification.
+The four Core parts of version 1 of the Takoform protocol (Overview and
+Conventions, Core Protocol, Authoring Contracts, and Considerations and
+References) are Stable and Frozen as of 2026-12-05. The optional
+[Settlement Profile](settlement.md) remains an Editor's Draft pending live
+payment-rail validation before its v1 freeze.
 
 | Part | Maturity |
 | --- | --- |
-| Overview and Conventions (this document) | Editor's Draft |
-| [Core Protocol](http.md) | Editor's Draft |
+| Overview and Conventions (this document) | Stable (Frozen) |
+| [Core Protocol](http.md) | Stable (Frozen) |
 | [Settlement Profile](settlement.md) | Editor's Draft (live payment-rail validation pending before v1 freeze) |
-| [Authoring Contracts](authoring.md) | Editor's Draft |
-| [Considerations and References](considerations.md) | Editor's Draft |
+| [Authoring Contracts](authoring.md) | Stable (Frozen) |
+| [Considerations and References](considerations.md) | Stable (Frozen) |
 | [Examples](examples.md) | Informative |
 
 The Core Protocol separates optional profiles from Core:
@@ -25,9 +28,8 @@ discovery metadata, and an enabled profile MAY define a single top-level
 `Resource`, and `Operation` objects, profile-specific routes under `{root}`,
 and profile-specific list query parameters. All commercial pricing, billing,
 Allowance, funding, usage ledger, and exit rules live in the optional
-[Settlement Profile](settlement.md). Both Core and Settlement remain Draft
-until validated against independent real Host and live payment-rail
-implementations before v1 freeze.
+[Settlement Profile](settlement.md), which remains an Editor's Draft pending
+live payment-rail validation while Core is frozen for v1.
 
 When a part is frozen, the SHA-256 digest of its source file is recorded in
 `spec/v1.freeze.json` in the specification repository. Later edits to a frozen

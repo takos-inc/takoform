@@ -111,8 +111,9 @@ and [Forms catalog](/spec/v1/http#4-forms-catalog).
 
 The [Settlement Profile](/spec/v1/settlement) is optional; free and self-hosted
 Hosts omit `Discovery.settlement`. Skip to [Section 3](#3-manage-resources) on
-those Hosts. Both Core and Settlement are Editor's Drafts being validated
-together before v1 freeze.
+those Hosts. Core is Stable and Frozen for `takoform.com/v1`, while the
+optional Settlement Profile remains an Editor's Draft pending live payment-rail
+validation before its v1 freeze.
 
 When `Discovery.settlement` is present, it publishes `publicOfferings`,
 `taxMode` set to `exclusive` or `inclusive`, `termsUrl`,

@@ -1,10 +1,11 @@
 # Takoform v1: Settlement Profile
 
-Status: Editor's Draft, 2026-12-03. This document specifies the optional
+Status: Editor's Draft, 2026-12-05. This document specifies the optional
 Settlement Profile for Hosts that publish comparable prices, show current
 spend, accept bounded funding or ongoing commercial billing, and guarantee safe
-exit. Together with the [Core Protocol](http.md), this profile remains Editor's
-Draft until validated against real Host and live payment-rail implementations.
+exit. While the [Core Protocol](http.md) is frozen for v1, this optional profile
+remains Editor's Draft until validated against live payment-rail
+implementations.
 The [Overview](README.md) defines the requirements language
 ([Section 2.1](README.md#21-requirements-language)), terms, and notation used
 here.

@@ -24,9 +24,9 @@ Core separates resource management from commercial billing so local and
 self-hosted Hosts implement only ten mandatory routes plus four optional direct
 login routes. Commercial Hosts enable the optional
 [Settlement Profile](/spec/v1/settlement) by adding `Discovery.settlement` and
-ten billing routes. Both Core and Settlement are Editor's Drafts being
-validated against real Host and live payment-rail implementations before v1
-freeze.
+ten billing routes. Core is Stable and Frozen for `takoform.com/v1`, while the
+optional Settlement Profile remains an Editor's Draft pending live payment-rail
+validation before its v1 freeze.
 
 Core uses flat discovery fields (`login`, `privateInputs`, optional
 `settlement`, and one `extensions` map from extension URL to discovery object)

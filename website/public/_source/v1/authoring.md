@@ -1,6 +1,6 @@
 # Takoform v1: Authoring Contracts
 
-Status: Editor's Draft, 2026-12-03. This document states what a Form,
+Status: Stable (Frozen), 2026-12-05. This document states what a Form,
 Interface, or Meter specification MUST define so independent Hosts and Clients
 interoperate. Payment Method authoring is defined in
 [Settlement Profile, Section 8](settlement.md#8-authoring-payment-methods).
@@ -116,13 +116,13 @@ Principal exports or reads data and checkpoints (and imports them into a
 replacement Resource on another Host) before deleting the Resource, including
 during a Settlement exit grace period
 ([Settlement Profile, Section 7](settlement.md#7-exit-protection)). Form-defined
-export MUST work without requiring `PUT {root}/resources/{uid}` (which is
-blocked after `Allowance.stoppedAt`) and without placing secrets in `output`
-(using `GET {root}/resources/{uid}?refresh=true`, `{root}/ext/...` streaming
-routes, or client-supplied data-plane credentials). If the Form allows a Host
-to pause active compute during exit grace while keeping stored data exportable,
-state what remains available while `paused: true` and how active compute
-resumes when billing reactivates.
+export MUST work without requiring `PUT {root}/resources/{uid}` (when updates
+are blocked during a Settlement exit grace period) and without placing secrets
+in `output` (using `GET {root}/resources/{uid}?refresh=true`, `{root}/ext/...`
+streaming routes, or client-supplied data-plane credentials). If the Form allows
+a Host to pause active compute while keeping stored data exportable, state what
+remains available while active compute is paused during exit grace and how
+active compute resumes when billing reactivates.
 
 ## 3. Authoring Interfaces
 
@@ -145,7 +145,7 @@ A conforming Meter specification MUST:
    integer quantities are measured, the fixed aggregation interval and
    boundary alignment used for reporting so interval splitting cannot alter
    rounded totals, and how sub-interval integer quantities are assigned at
-   `/billing` switch or stop boundaries (exact sub-interval readings or
+   billing switch or stop boundaries (exact sub-interval readings or
    time-proportional integer allocation preserving non-zero active quantities).
 
 A Meter defines only what is measured, never a currency or price.

@@ -27,11 +27,11 @@ normative or non-normative. Raw Markdown files are served at `/_source/v1/*.md`:
 
 | Raw file | Authority and maturity |
 | --- | --- |
-| <a href="/_source/v1/README.md" target="_blank" rel="noopener"><code>/_source/v1/README.md</code></a> | Normative; Editor's Draft |
-| <a href="/_source/v1/http.md" target="_blank" rel="noopener"><code>/_source/v1/http.md</code></a> | Normative; Editor's Draft |
+| <a href="/_source/v1/README.md" target="_blank" rel="noopener"><code>/_source/v1/README.md</code></a> | Normative; Stable (Frozen) |
+| <a href="/_source/v1/http.md" target="_blank" rel="noopener"><code>/_source/v1/http.md</code></a> | Normative; Stable (Frozen) |
 | <a href="/_source/v1/settlement.md" target="_blank" rel="noopener"><code>/_source/v1/settlement.md</code></a> | Normative when enabled; Editor's Draft (live payment-rail validation pending before v1 freeze) |
-| <a href="/_source/v1/authoring.md" target="_blank" rel="noopener"><code>/_source/v1/authoring.md</code></a> | Normative; Editor's Draft |
-| <a href="/_source/v1/considerations.md" target="_blank" rel="noopener"><code>/_source/v1/considerations.md</code></a> | Sections 3 and 4.1 normative; Editor's Draft |
+| <a href="/_source/v1/authoring.md" target="_blank" rel="noopener"><code>/_source/v1/authoring.md</code></a> | Normative; Stable (Frozen) |
+| <a href="/_source/v1/considerations.md" target="_blank" rel="noopener"><code>/_source/v1/considerations.md</code></a> | Sections 3 and 4.1 normative; Stable (Frozen) |
 | <a href="/_source/v1/examples.md" target="_blank" rel="noopener"><code>/_source/v1/examples.md</code></a> | Informative |
 
 The SHA-256 digests of the five normative files are recorded in
