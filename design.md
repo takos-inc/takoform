@@ -7,19 +7,19 @@ operators.
 ## Visual system
 
 - Genre: technical specification (editorial restraint, zero marketing chrome).
-- Palette: pure white paper monochrome palette (`--tf-*`) in
-  `website/.vitepress/theme/custom.css` (`appearance: false` in `config.mts`,
-  light-only with no dark-mode inversion, colored tints, or decorative shadows):
-  `#ffffff` paper across page, navbar, sidebar, tables, and blockquotes;
-  `#fafafa` subtle code-block surface; `#111111` primary ink and headings;
-  `#525252` secondary ink; `#e5e5e5` hairline rules; `#a3a3a3` link underline
-  (`#000000` hover).
+- Palette: black-base white monochrome palette (`--tf-*`) in
+  `website/.vitepress/theme/custom.css` (`appearance: "force-dark"` in
+  `config.mts`, dark-only with no blue/green/purple accents or decorative
+  shadows): `#0a0a0a` black canvas across page, navbar, sidebar, and tables;
+  `#111111` code-block surface; `#ffffff` headings and links; `#f5f5f5` primary
+  body text; `#a3a3a3` secondary ink; `#262626` hairline rules; `#737373` link
+  underline (`#ffffff` hover).
 - Typography: preserve VitePress's installed local sans and monospace font
   stacks (`--vp-font-family-base`, `--vp-font-family-mono`). Headings are always
-  upright roman (`font-style: normal`) with tabular numerals in `#111111` with a
+  upright roman (`font-style: normal`) with tabular numerals in `#ffffff` with a
   hairline bottom rule under `h2`. Reading measure stays near 68-72ch. Tables
-  use crisp hairline borders on `#ffffff`; blockquotes use square-corner borders
-  on `#ffffff`.
+  use crisp hairline borders on `#0a0a0a`; blockquotes use square-corner borders
+  on `#0f0f0f`.
 - Chrome and responsiveness: flat hairline navigation bar (`Specification`,
   `Parts`, `Conformance`), left sidebar TOC (`Specification` and `Project`),
   and right page outline. Root `overflow-x: clip`, minimum 44px touch targets on

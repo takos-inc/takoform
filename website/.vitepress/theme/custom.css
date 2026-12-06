@@ -1,31 +1,32 @@
 /* Hallmark · genre: editorial · macrostructure: Technical Report · design-system: design.md · theme: W3C TR / IETF RFC · enrichment: none · motion: none */
 
-/* Pure white technical specification palette. */
-:root {
-  --tf-paper: #ffffff;
-  --tf-surface: #ffffff;
-  --tf-surface-alt: #fafafa;
-  --tf-code-bg: #fafafa;
-  --tf-ink: #111111;
-  --tf-ink-2: #525252;
-  --tf-ink-3: #737373;
-  --tf-rule: #e5e5e5;
-  --tf-rule-subtle: #eeeeee;
-  --tf-accent: #111111;
-  --tf-accent-hover: #000000;
-  --tf-accent-soft: #fafafa;
-  --tf-accent-border: #a3a3a3;
-  --tf-note-accent: #737373;
-  --tf-note-bg: #ffffff;
-  --tf-note-border: #e5e5e5;
+/* Pure black-base white monochrome technical specification palette. */
+:root,
+.dark {
+  --tf-paper: #0a0a0a;
+  --tf-surface: #0a0a0a;
+  --tf-surface-alt: #141414;
+  --tf-code-bg: #111111;
+  --tf-ink: #f5f5f5;
+  --tf-ink-2: #a3a3a3;
+  --tf-ink-3: #8a8a8a;
+  --tf-rule: #262626;
+  --tf-rule-subtle: #1c1c1c;
+  --tf-accent: #ffffff;
+  --tf-accent-hover: #ffffff;
+  --tf-accent-soft: #171717;
+  --tf-accent-border: #737373;
+  --tf-note-accent: #a3a3a3;
+  --tf-note-bg: #0f0f0f;
+  --tf-note-border: #262626;
 
   --tf-font-sans: var(--vp-font-family-base);
   --tf-font-mono: var(--vp-font-family-mono);
 
-  /* Override VitePress theme tokens completely for a pure white paper aesthetic. */
+  /* Override VitePress theme tokens completely for a black-base white monochrome aesthetic. */
   --vp-c-bg: var(--tf-paper);
   --vp-c-bg-alt: var(--tf-paper);
-  --vp-c-bg-elv: var(--tf-paper);
+  --vp-c-bg-elv: #111111;
   --vp-c-bg-soft: var(--tf-surface-alt);
   --vp-c-text-1: var(--tf-ink);
   --vp-c-text-2: var(--tf-ink-2);
@@ -43,7 +44,7 @@
   --vp-c-indigo-3: var(--tf-accent);
   --vp-c-indigo-soft: var(--tf-accent-soft);
   --vp-code-block-bg: var(--tf-code-bg);
-  --vp-code-bg: var(--tf-code-bg);
+  --vp-code-bg: #161616;
   --vp-code-color: var(--tf-ink);
   --vp-code-lang-color: var(--tf-ink-2);
   --vp-nav-bg-color: var(--tf-paper);
@@ -182,7 +183,7 @@ h6 {
 .vp-doc h2[id^="part-"] {
   margin-top: 3.5rem;
   padding-top: 1.25rem;
-  border-top: 1px solid var(--tf-ink);
+  border-top: 1px solid var(--tf-accent-border);
   border-bottom: 1px solid var(--tf-rule);
   font-size: 1.5rem;
 }
@@ -269,11 +270,11 @@ h6 {
 
 .vp-doc th {
   background-color: var(--tf-paper);
-  color: var(--tf-ink);
+  color: var(--tf-accent);
   font-weight: 600;
   font-size: 0.875rem;
   text-align: start;
-  border-bottom: 1px solid var(--tf-ink);
+  border-bottom: 1px solid var(--tf-accent-border);
 }
 
 /* Keep words in table code whole: breakTableCode in config.mts adds break hints

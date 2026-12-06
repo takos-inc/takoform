@@ -194,7 +194,7 @@ export default defineConfig({
   lang: "en",
   title: "Takoform",
   description: "An open HTTP specification for managing infrastructure resources across independent servers, with an optional Settlement Profile.",
-  appearance: false,
+  appearance: "force-dark",
   cleanUrls: true,
   lastUpdated: false,
   srcExclude: ["public/**"],
@@ -202,7 +202,7 @@ export default defineConfig({
     anchor: {
       slugify: githubSlugify,
     },
-    theme: "github-light-high-contrast",
+    theme: "github-dark-high-contrast",
     codeTransformers: [wrappedCodeLines],
     config(md) {
       recordOpeningParagraphs(md, openingParagraphs);
@@ -233,7 +233,7 @@ export default defineConfig({
     ["meta", { property: "og:image:alt", content: "Takoform v1: Open HTTP protocol for cloud resource management and settlement." }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:image", content: "https://takoform.com/og.png" }],
-    ["meta", { name: "color-scheme", content: "light" }],
+    ["meta", { name: "color-scheme", content: "dark" }],
   ],
   transformPageData(pageData, { siteConfig }) {
     if (pageData.frontmatter?.description !== undefined || pageData.description) return;

@@ -61,7 +61,7 @@
 
 /* Document masthead */
 .tr-masthead h1 {
-  color: var(--tf-ink);
+  color: var(--tf-accent);
   font-size: clamp(2rem, 3.6vw, 2.5rem);
   font-weight: 650;
   letter-spacing: -0.025em;
@@ -160,8 +160,8 @@
 
 .tr-spec-table th {
   background-color: var(--tf-paper);
-  border-bottom: 1px solid var(--tf-ink);
-  color: var(--tf-ink);
+  border-bottom: 1px solid var(--tf-accent-border);
+  color: var(--tf-accent);
   font-size: 0.8125rem;
   font-weight: 650;
   letter-spacing: 0.03em;
