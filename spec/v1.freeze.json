@@ -4,14 +4,14 @@
   "normativeFiles": [
     {
       "path": "spec/v1/README.md",
-      "status": "draft",
-      "sha256": "sha256:a1cf90552cad897b8e99dc7695034e800d128099be38c2abd8d3623436dc56e9",
+      "status": "frozen",
+      "sha256": "sha256:da08e44cb8800bcd50743ebf646cef75ddedb3786076944ea9449f3c49d83032",
       "history": []
     },
     {
       "path": "spec/v1/http.md",
-      "status": "draft",
-      "sha256": "sha256:ebcc3e5a792f614539033453d2d9d038568d63772317ea5b7d5bb23c682d986b",
+      "status": "frozen",
+      "sha256": "sha256:2d8f08b9f2684553758e5e62e8871eda28a0d93e9ed489cf099febb023382f5c",
       "history": []
     },
     {
@@ -22,14 +22,14 @@
     },
     {
       "path": "spec/v1/authoring.md",
-      "status": "draft",
-      "sha256": "sha256:4feee6471d1f0bee8af77485d923cc36b320a311ffe543c7c302aefa88bc99cf",
+      "status": "frozen",
+      "sha256": "sha256:e1f77a04fb56bb339ea45ec26d1583e6d04aaccc69806b001cd02b4b36497d07",
       "history": []
     },
     {
       "path": "spec/v1/considerations.md",
-      "status": "draft",
-      "sha256": "sha256:40450ab6ff5f5333c0febbae549db111fbfcce667d16fdc1ea87349f363dd90f",
+      "status": "frozen",
+      "sha256": "sha256:66caf0503af8dcea956e055e4330db4f177a4bb199708a04ffd3f91cc4bc1f6a",
       "history": []
     }
   ]

@@ -1,21 +1,24 @@
 # Takoform v1: Overview and Conventions
 
-Status: Editor's Draft, 2026-12-03. This document introduces the Takoform
+Status: Stable, 2026-12-06. This document introduces the Takoform
 protocol, defines the terms and notation used across the specification, and
 states the conformance requirements.
 
 ## Status of This Document
 
-This is an Editor's Draft of version 1 of the Takoform protocol
-(`takoform.com/v1`). It is a work in progress and may change at any time.
+The Core Protocol and its companion normative documents are frozen as version 1
+of the Takoform specification (`takoform.com/v1`). Future edits to frozen
+documents are limited to editorial corrections that do not change conforming
+behavior. The optional [Settlement Profile](settlement.md) remains an Editor's
+Draft.
 
 | Part | Maturity |
 | --- | --- |
-| Overview and Conventions (this document) | Editor's Draft |
-| [Core Protocol](http.md) | Editor's Draft |
+| Overview and Conventions (this document) | Stable (frozen) |
+| [Core Protocol](http.md) | Stable (frozen) |
+| [Authoring Contracts](authoring.md) | Stable (frozen) |
+| [Considerations and References](considerations.md) | Stable (frozen) |
 | [Settlement Profile](settlement.md) | Editor's Draft |
-| [Authoring Contracts](authoring.md) | Editor's Draft |
-| [Considerations and References](considerations.md) | Editor's Draft |
 | [Examples](examples.md) | Informative |
 
 Pricing, billing, funding, usage ledgers, and exit protection are defined in

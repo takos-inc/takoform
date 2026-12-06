@@ -24,22 +24,25 @@ All six parts of `takoform.com/v1` in one page. Parts I through V are normative;
 
 ## Part I: Overview and Conventions {#part-overview}
 
-Status: Editor's Draft, 2026-12-03. This document introduces the Takoform
+Status: Stable, 2026-12-06. This document introduces the Takoform
 protocol, defines the terms and notation used across the specification, and
 states the conformance requirements.
 
 ### Status of This Document {#overview-status-of-this-document}
 
-This is an Editor's Draft of version 1 of the Takoform protocol
-(`takoform.com/v1`). It is a work in progress and may change at any time.
+The Core Protocol and its companion normative documents are frozen as version 1
+of the Takoform specification (`takoform.com/v1`). Future edits to frozen
+documents are limited to editorial corrections that do not change conforming
+behavior. The optional [Settlement Profile](#part-settlement) remains an Editor's
+Draft.
 
 | Part | Maturity |
 | --- | --- |
-| Overview and Conventions (this document) | Editor's Draft |
-| [Core Protocol](#part-http) | Editor's Draft |
+| Overview and Conventions (this document) | Stable (frozen) |
+| [Core Protocol](#part-http) | Stable (frozen) |
+| [Authoring Contracts](#part-authoring) | Stable (frozen) |
+| [Considerations and References](#part-considerations) | Stable (frozen) |
 | [Settlement Profile](#part-settlement) | Editor's Draft |
-| [Authoring Contracts](#part-authoring) | Editor's Draft |
-| [Considerations and References](#part-considerations) | Editor's Draft |
 | [Examples](#part-examples) | Informative |
 
 Pricing, billing, funding, usage ledgers, and exit protection are defined in
@@ -325,7 +328,7 @@ conforming behavior MAY keep the existing URL.
 
 ## Part II: Core Protocol {#part-http}
 
-Status: Editor's Draft, 2026-12-03. This document specifies the Core HTTP
+Status: Stable, 2026-12-06. This document specifies the Core HTTP
 interface that every Takoform Host implements. The [Overview](#part-overview)
 defines the requirements language
 ([Section 2.1](#overview-21-requirements-language)), terms, and notation used
@@ -1383,7 +1386,7 @@ This section is informative.
 
 ## Part III: Authoring Contracts {#part-authoring}
 
-Status: Editor's Draft, 2026-12-03. This document states what a Form,
+Status: Stable, 2026-12-06. This document states what a Form,
 Interface, or Meter specification MUST define so independent Hosts and Clients
 interoperate. Payment Method authoring is defined in
 [Settlement Profile, Section 8](#settlement-8-authoring-payment-methods).
@@ -1614,7 +1617,7 @@ partitioning cannot alter rounded totals.
 
 ## Part IV: Considerations and References {#part-considerations}
 
-Status: Editor's Draft, 2026-12-03. Sections 1, 2, 4.2, and 5 are informative.
+Status: Stable, 2026-12-06. Sections 1, 2, 4.2, and 5 are informative.
 Sections 3 and 4.1 are normative. The [Overview](#part-overview) defines the
 requirements language ([Section 2.1](#overview-21-requirements-language)),
 terms, and notation used here.
@@ -1854,6 +1857,8 @@ This section is informative.
 - 2026-12-03: Simplified Core and Settlement for standard HTTP and JSON
   interoperability, added direct login and billing summaries, and clarified
   reference tracking, pagination, and evaluation order.
+- 2026-12-06: Froze the Core Protocol, Overview and Conventions, Authoring
+  Contracts, and Considerations and References for version 1.
 
 ---
 

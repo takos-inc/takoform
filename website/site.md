@@ -13,9 +13,10 @@ capabilities through each Host's `/.well-known/takoform` endpoint.
 ## Sources
 
 Every page under `/spec/v1/` is generated deterministically from `spec/v1/` in
-the [Takoform repository](https://github.com/tako0614/takoform). The five
-normative documents are currently unfrozen Editor's Drafts. Verbatim Markdown
-sources are served under `/_source/v1/*.md`:
+the [Takoform repository](https://github.com/tako0614/takoform). The four Core
+normative documents are frozen for version 1; the optional Settlement Profile
+remains an Editor's Draft. Verbatim Markdown sources are served under
+`/_source/v1/*.md`:
 
 | Raw file | Authority |
 | --- | --- |

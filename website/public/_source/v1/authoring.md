@@ -1,6 +1,6 @@
 # Takoform v1: Authoring Contracts
 
-Status: Editor's Draft, 2026-12-03. This document states what a Form,
+Status: Stable, 2026-12-06. This document states what a Form,
 Interface, or Meter specification MUST define so independent Hosts and Clients
 interoperate. Payment Method authoring is defined in
 [Settlement Profile, Section 8](settlement.md#8-authoring-payment-methods).

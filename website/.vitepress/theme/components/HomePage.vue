@@ -69,7 +69,7 @@ const specDocuments: SpecDocumentRow[] = [
     title: "Settlement Profile",
     href: "/spec/v1/settlement",
     scope: "Optional commercial profile for Offerings, Tariffs, Allowances, usage, and exit protection.",
-    authority: "Optional",
+    authority: "Optional (Draft)",
     sourceHref: "/_source/v1/settlement.md",
     sourceLabel: "raw .md",
     sourceAriaLabel: "Raw Markdown for Settlement Profile",
@@ -126,7 +126,7 @@ const wireBlocks = [
       <header class="tr-masthead" aria-labelledby="tr-title">
         <h1 id="tr-title">Takoform</h1>
         <p class="tr-masthead__abstract">
-          Takoform (<code>takoform.com/v1</code>) is a draft HTTP specification and JSON model
+          Takoform (<code>takoform.com/v1</code>) is an HTTP specification and JSON model
           for creating, inspecting, and deleting infrastructure resources on independent servers.
           Authors publish Form, Interface, and Meter contracts at HTTPS URLs, and commercial
           servers may add the optional Settlement Profile for pricing and usage accounting.

@@ -7,7 +7,7 @@ sourceLanguage: "en"
 ---
 # Takoform v1: Core Protocol
 
-Status: Editor's Draft, 2026-12-03. This document specifies the Core HTTP
+Status: Stable, 2026-12-06. This document specifies the Core HTTP
 interface that every Takoform Host implements. The [Overview](/spec/v1/)
 defines the requirements language
 ([Section 2.1](/spec/v1/#21-requirements-language)), terms, and notation used

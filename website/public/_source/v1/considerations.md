@@ -1,6 +1,6 @@
 # Takoform v1: Considerations and References
 
-Status: Editor's Draft, 2026-12-03. Sections 1, 2, 4.2, and 5 are informative.
+Status: Stable, 2026-12-06. Sections 1, 2, 4.2, and 5 are informative.
 Sections 3 and 4.1 are normative. The [Overview](README.md) defines the
 requirements language ([Section 2.1](README.md#21-requirements-language)),
 terms, and notation used here.
@@ -240,3 +240,5 @@ This section is informative.
 - 2026-12-03: Simplified Core and Settlement for standard HTTP and JSON
   interoperability, added direct login and billing summaries, and clarified
   reference tracking, pagination, and evaluation order.
+- 2026-12-06: Froze the Core Protocol, Overview and Conventions, Authoring
+  Contracts, and Considerations and References for version 1.
