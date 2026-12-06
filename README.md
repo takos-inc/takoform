@@ -26,8 +26,6 @@ the optional Settlement Profile. Their SHA-256 digests are tracked in
 | [Settlement Profile](spec/v1/settlement.md) | Optional Offerings, Tariffs, Allowances, usage ledger, exit protection, Payment Methods | Optional |
 | [Examples](spec/v1/examples.md) | Worked HTTP transcripts for Core and Settlement | Informative |
 
-Earlier pre-1.0 drafts remain in Git history on `archive/pre-v1-forms-api`.
-
 ## Example
 
 ```http

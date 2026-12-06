@@ -140,10 +140,10 @@ const wireBlocks = [
             <dt>Repository</dt>
             <dd>
               <a
-                href="https://github.com/tako0614/takoform"
+                href="https://github.com/takos-inc/takoform"
                 target="_blank"
                 rel="noopener"
-              >github.com/tako0614/takoform</a>
+              >github.com/takos-inc/takoform</a>
             </dd>
           </div>
           <div>

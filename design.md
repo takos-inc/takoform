@@ -50,8 +50,7 @@ The site is English-only and documents `takoform.com/v1`:
   (enforced by `checkDistLinks()`).
 - `/conformance/`: concise guide to the black-box HTTP probe, disposable
   reference Host, and coverage script in `conformance/v1/`.
-- `/site`: short colophon with canonical raw Markdown links, licensing, and
-  pre-1.0 archive notes.
+- `/site`: short colophon with canonical raw Markdown links and licensing.
 
 Retired guide routes (`/start/`, `/model/`, `/client/`, `/host/`,
 `/authoring/`, `/glossary`, and their `/en/` aliases) 301-redirect in

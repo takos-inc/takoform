@@ -5,7 +5,7 @@ import { nestHeadings } from "./heading-levels.mjs";
 import { recordOpeningParagraphs, summarize } from "./page-summary.mjs";
 
 const openingParagraphs = new Map<string, string>();
-const repository = "https://github.com/tako0614/takoform";
+const repository = "https://github.com/takos-inc/takoform";
 const DEV_OPTIMIZE_TARGET = "es2022";
 const BUILD_TARGET = "es2022";
 
@@ -282,7 +282,7 @@ export default defineConfig({
     socialLinks: [{ icon: "github", link: repository }],
     footer: {
       message:
-        '<a href="/site">About this site</a> &nbsp;|&nbsp; <a href="https://github.com/tako0614/takoform">GitHub</a>',
+        '<a href="/site">About this site</a> &nbsp;|&nbsp; <a href="https://github.com/takos-inc/takoform">GitHub</a>',
       copyright: "Apache License 2.0, 2026 Takoform contributors",
     },
     docFooter: { prev: "Previous page", next: "Next page" },

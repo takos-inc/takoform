@@ -1,6 +1,6 @@
 ---
 title: About this site
-description: Canonical Markdown sources, provenance, licensing, and archive notes for takoform.com.
+description: Canonical Markdown sources, provenance, and licensing for takoform.com.
 ---
 
 # About this site
@@ -13,7 +13,7 @@ capabilities through each Host's `/.well-known/takoform` endpoint.
 ## Sources
 
 Every page under `/spec/v1/` is generated deterministically from `spec/v1/` in
-the [Takoform repository](https://github.com/tako0614/takoform). All five
+the [Takoform repository](https://github.com/takos-inc/takoform). All five
 normative documents are frozen for version 1. Verbatim Markdown sources are
 served under `/_source/v1/*.md`:
 
@@ -34,8 +34,3 @@ in `spec/v1.freeze.json` and verified by `bun run check:spec`.
 The specification, examples, and conformance tools in this repository are
 licensed under the Apache License, Version 2.0, including its contributor
 patent grant. See `LICENSE` in the repository for the full text.
-
-## Pre-1.0 archive
-
-Earlier pre-1.0 drafts remain in Git history on the `archive/pre-v1-forms-api`
-branch. Current pages cover `takoform.com/v1` only.

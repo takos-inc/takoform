@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readdirSync, readFileSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join, relative } from "node:path";
 
-export const REPOSITORY_BLOB_BASE = "https://github.com/tako0614/takoform/blob/main";
+export const REPOSITORY_BLOB_BASE = "https://github.com/takos-inc/takoform/blob/main";
 
 export const MIRROR_SPECS = Object.freeze([
   { source: "spec/v1/README.md", website: "website/spec/v1/index.md", raw: "website/public/_source/v1/README.md", normative: true, title: "Takoform v1: Overview and Conventions" },
