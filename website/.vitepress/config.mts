@@ -194,6 +194,7 @@ export default defineConfig({
   lang: "en",
   title: "Takoform",
   description: "An open HTTP specification for managing infrastructure resources across independent servers, with an optional Settlement Profile.",
+  appearance: false,
   cleanUrls: true,
   lastUpdated: false,
   srcExclude: ["public/**"],
@@ -201,10 +202,7 @@ export default defineConfig({
     anchor: {
       slugify: githubSlugify,
     },
-    theme: {
-      light: "github-light-high-contrast",
-      dark: "github-dark-high-contrast",
-    },
+    theme: "github-light-high-contrast",
     codeTransformers: [wrappedCodeLines],
     config(md) {
       recordOpeningParagraphs(md, openingParagraphs);
@@ -235,7 +233,7 @@ export default defineConfig({
     ["meta", { property: "og:image:alt", content: "Takoform v1: Open HTTP protocol for cloud resource management and settlement." }],
     ["meta", { name: "twitter:card", content: "summary_large_image" }],
     ["meta", { name: "twitter:image", content: "https://takoform.com/og.png" }],
-    ["meta", { name: "color-scheme", content: "light dark" }],
+    ["meta", { name: "color-scheme", content: "light" }],
   ],
   transformPageData(pageData, { siteConfig }) {
     if (pageData.frontmatter?.description !== undefined || pageData.description) return;
@@ -284,11 +282,10 @@ export default defineConfig({
     socialLinks: [{ icon: "github", link: repository }],
     footer: {
       message:
-        '<a href="/site">About this site</a> · <a href="https://github.com/tako0614/takoform">GitHub</a>',
-      copyright: "Apache License 2.0 · © 2026 Takoform contributors",
+        '<a href="/site">About this site</a> &nbsp;|&nbsp; <a href="https://github.com/tako0614/takoform">GitHub</a>',
+      copyright: "Apache License 2.0, 2026 Takoform contributors",
     },
     docFooter: { prev: "Previous page", next: "Next page" },
-    darkModeSwitchLabel: "Appearance",
     returnToTopLabel: "Return to top",
     sidebarMenuLabel: "Menu",
     outlineTitle: "On this page",

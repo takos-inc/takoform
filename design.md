@@ -7,23 +7,19 @@ operators.
 ## Visual system
 
 - Genre: technical specification (editorial restraint, zero marketing chrome).
-- Palette: locked named custom properties (`--tf-*`) in
-  `website/.vitepress/theme/custom.css` overriding VitePress defaults completely
-  (no default indigo/purple accents or decorative shadows):
-  - Light mode: `#ffffff` paper, `#f7f8fa` subtle surface, `#f6f8fa` code
-    background, `#111827` primary ink, `#4b5563` secondary ink, `#d0d7de`
-    hairline rules, `#005a9c` standards-body cobalt accent (`#004478` hover),
-    `#2e7d32` / `#f5fbf6` W3C Example accent, and `#475569` / `#f8fafc` W3C Note
-    accent.
-  - Dark mode: `#111418` paper, `#181c22` surface, `#161a20` code background,
-    `#e6edf3` primary ink, `#9aa4b2` secondary ink, `#2d333b` hairline rules,
-    and `#6cb4ee` accent (`#93c9f5` hover).
+- Palette: pure white paper monochrome palette (`--tf-*`) in
+  `website/.vitepress/theme/custom.css` (`appearance: false` in `config.mts`,
+  light-only with no dark-mode inversion, colored tints, or decorative shadows):
+  `#ffffff` paper across page, navbar, sidebar, tables, and blockquotes;
+  `#fafafa` subtle code-block surface; `#111111` primary ink and headings;
+  `#525252` secondary ink; `#e5e5e5` hairline rules; `#a3a3a3` link underline
+  (`#000000` hover).
 - Typography: preserve VitePress's installed local sans and monospace font
   stacks (`--vp-font-family-base`, `--vp-font-family-mono`). Headings are always
-  upright roman (`font-style: normal`) with tabular numerals; `h1` and `h2` use
-  the standards-body cobalt accent with a hairline bottom rule under `h2`.
-  Reading measure stays near 68-72ch. Tables use crisp hairline borders without
-  alternating zebra tint; blockquotes use square-corner W3C Note styling.
+  upright roman (`font-style: normal`) with tabular numerals in `#111111` with a
+  hairline bottom rule under `h2`. Reading measure stays near 68-72ch. Tables
+  use crisp hairline borders on `#ffffff`; blockquotes use square-corner borders
+  on `#ffffff`.
 - Chrome and responsiveness: flat hairline navigation bar (`Specification`,
   `Parts`, `Conformance`), left sidebar TOC (`Specification` and `Project`),
   and right page outline. Root `overflow-x: clip`, minimum 44px touch targets on
@@ -36,11 +32,11 @@ operators.
 
 The site is English-only and documents `takoform.com/v1`:
 
-- `/` (Technical Report cover in `HomePage.vue`): title, draft subtitle, short
-  abstract, 3-row metadata `<dl>`, `Specification` table (single-page edition
-  plus all six parts with `target="_blank"` raw Markdown links), one short
-  `POST /v1/resources` request/response example, and a compact colophon linking
-  to `/conformance/` and `/site`.
+- `/` (Technical Report cover in `HomePage.vue`): title, short abstract naming
+  `takoform.com/v1`, 3-row metadata `<dl>`, `Specification` table (single-page
+  edition plus all six parts with `target="_blank"` raw Markdown links), one
+  short `POST /v1/resources` request/response example, and a compact colophon
+  linking to `/conformance/` and `/site`.
 - `/spec/v1/all`: single-page complete specification concatenating all six
   parts (`README.md`, `http.md`, `authoring.md`, `considerations.md`,
   `settlement.md`, `examples.md`) with prefix-disambiguated headings and in-page

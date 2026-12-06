@@ -61,23 +61,15 @@
 
 /* Document masthead */
 .tr-masthead h1 {
-  color: var(--tf-accent);
-  font-size: clamp(2rem, 3.6vw, 2.65rem);
+  color: var(--tf-ink);
+  font-size: clamp(2rem, 3.6vw, 2.5rem);
   font-weight: 650;
   letter-spacing: -0.025em;
   line-height: 1.15;
 }
 
-.tr-home .tr-masthead__subtitle {
-  margin-block-start: var(--tr-space-2xs);
-  font-family: var(--tf-font-mono);
-  font-size: 0.875rem;
-  color: var(--tf-ink-2);
-  letter-spacing: 0.01em;
-}
-
 .tr-home .tr-masthead__abstract {
-  margin-block-start: var(--tr-space-md);
+  margin-block-start: var(--tr-space-sm);
   max-width: 66ch;
   font-size: 1.03125rem;
   line-height: 1.68;
@@ -87,7 +79,7 @@
 /* Specification metadata definition list */
 .tr-meta {
   margin: var(--tr-space-md) 0 0;
-  border-top: 2px solid var(--tf-accent);
+  border-top: 1px solid var(--tf-rule);
   border-bottom: 1px solid var(--tf-rule);
   font-size: 0.9375rem;
   font-variant-numeric: tabular-nums;
@@ -167,8 +159,8 @@
 }
 
 .tr-spec-table th {
-  background-color: var(--tf-surface);
-  border-bottom: 2px solid var(--tf-rule);
+  background-color: var(--tf-paper);
+  border-bottom: 1px solid var(--tf-ink);
   color: var(--tf-ink);
   font-size: 0.8125rem;
   font-weight: 650;
@@ -177,7 +169,7 @@
 }
 
 .tr-spec-table tr.tr-spec-table__complete {
-  background-color: var(--tf-accent-soft);
+  background-color: var(--tf-paper);
 }
 
 .tr-spec-table__part a {
@@ -206,24 +198,12 @@
   white-space: nowrap;
 }
 
-/* W3C Technical Report style example box */
+/* Plain white paper wire example */
 .tr-example {
   margin: var(--tr-space-sm) 0 0;
-  padding: var(--tr-space-sm);
-  border-inline-start: 3px solid var(--tf-example-accent);
-  border-top: 1px solid var(--tf-example-border);
-  border-right: 1px solid var(--tf-example-border);
-  border-bottom: 1px solid var(--tf-example-border);
-  background-color: var(--tf-example-bg);
-}
-
-.tr-example__header {
-  font-family: var(--tf-font-mono);
-  font-size: 0.75rem;
-  font-weight: 650;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: var(--tf-example-accent);
+  padding: 0;
+  border: none;
+  background-color: var(--tf-paper);
 }
 
 .tr-home .tr-example__label {
@@ -234,6 +214,10 @@
   line-height: 1.45;
 }
 
+.tr-home .tr-example__label:first-child {
+  margin-block-start: 0;
+}
+
 .tr-example pre {
   margin: 0;
   padding: 0.75rem 0.875rem;
@@ -241,7 +225,7 @@
   overflow-x: auto;
   border: 1px solid var(--tf-rule);
   border-radius: 3px;
-  background-color: var(--tf-paper);
+  background-color: var(--tf-code-bg);
   color: var(--tf-ink);
   font-family: var(--tf-font-mono);
   font-size: 0.84375rem;
@@ -281,10 +265,6 @@
   .tr-meta > div {
     grid-template-columns: minmax(9.5rem, 11rem) minmax(0, 1fr);
     padding-block: 0;
-  }
-
-  .tr-example {
-    padding: var(--tr-space-md);
   }
 }
 

@@ -125,12 +125,11 @@ const wireBlocks = [
     <div class="tr-home__inner">
       <header class="tr-masthead" aria-labelledby="tr-title">
         <h1 id="tr-title">Takoform</h1>
-        <p class="tr-masthead__subtitle">Editor's Draft · <code>takoform.com/v1</code></p>
         <p class="tr-masthead__abstract">
-          Takoform defines an HTTP API and JSON model for creating, inspecting, and deleting
-          infrastructure resources on independent servers. Authors publish Form, Interface, and
-          Meter contracts at HTTPS URLs, and commercial servers may add the optional Settlement
-          Profile for pricing and usage accounting.
+          Takoform (<code>takoform.com/v1</code>) is a draft HTTP specification and JSON model
+          for creating, inspecting, and deleting infrastructure resources on independent servers.
+          Authors publish Form, Interface, and Meter contracts at HTTPS URLs, and commercial
+          servers may add the optional Settlement Profile for pricing and usage accounting.
         </p>
         <dl class="tr-meta">
           <div>
@@ -200,7 +199,6 @@ const wireBlocks = [
       <section class="tr-section" aria-labelledby="tr-example">
         <h2 id="tr-example">Example</h2>
         <figure class="tr-example">
-          <div class="tr-example__header">Creating a Resource</div>
           <template v-for="block in wireBlocks" :key="block.label">
             <p class="tr-example__label">{{ block.label }}</p>
             <pre class="takoform-wrap"><code><template v-for="(line, i) in block.lines" :key="i"><span class="line" :style="line.style"><template v-for="(segment, k) in line.segments" :key="k"><wbr v-if="segment.hint"><span v-if="segment.keep" class="takoform-keep">{{ segment.text }}</span><template v-else>{{ segment.text }}</template></template></span><template v-if="i < block.lines.length - 1">{{ "\n" }}</template></template></code></pre>
