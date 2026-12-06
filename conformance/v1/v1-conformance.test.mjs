@@ -884,7 +884,10 @@ describe("Probe Self-Verification", () => {
       ) {
         return send(403, { type: `${PROBLEM_PREFIX}forbidden`, title: "Bad origin", status: 403 });
       }
-      if (sfsValues.length > 1 || (sfsValues.length === 1 && sfsValues[0] === "cross-site")) {
+      if (
+        sfsValues.length > 1 ||
+        (sfsValues.length === 1 && (sfsValues[0].includes(",") || sfsValues[0].includes(" ") || sfsValues[0] === "cross-site"))
+      ) {
         return send(403, { type: `${PROBLEM_PREFIX}forbidden`, title: "Cross-site", status: 403 });
       }
 
@@ -2098,9 +2101,9 @@ describe("Probe Self-Verification", () => {
       }
       if (
         rawOrigins.length > 1 ||
-        (rawOrigins.length === 1 && (rawOrigins[0].includes(",") || rawOrigins[0] !== origin)) ||
+        (rawOrigins.length === 1 && (rawOrigins[0].includes(",") || rawOrigins[0].includes(" ") || rawOrigins[0] !== origin)) ||
         rawFetchSites.length > 1 ||
-        (rawFetchSites.length === 1 && rawFetchSites[0] === "cross-site")
+        (rawFetchSites.length === 1 && (rawFetchSites[0].includes(",") || rawFetchSites[0].includes(" ") || rawFetchSites[0] === "cross-site"))
       ) {
         return send(403, { type: `${PROBLEM_PREFIX}forbidden`, title: "Forbidden", status: 403 });
       }
