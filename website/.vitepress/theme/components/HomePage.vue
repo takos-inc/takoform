@@ -69,7 +69,7 @@ const specDocuments: SpecDocumentRow[] = [
     title: "Settlement Profile",
     href: "/spec/v1/settlement",
     scope: "Optional commercial profile for Offerings, Tariffs, Allowances, usage, and exit protection.",
-    authority: "Optional (Draft)",
+    authority: "Optional (Normative)",
     sourceHref: "/_source/v1/settlement.md",
     sourceLabel: "raw .md",
     sourceAriaLabel: "Raw Markdown for Settlement Profile",

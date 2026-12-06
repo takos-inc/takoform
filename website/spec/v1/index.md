@@ -13,11 +13,10 @@ states the conformance requirements.
 
 ## Status of This Document
 
-The Core Protocol and its companion normative documents are frozen as version 1
-of the Takoform specification (`takoform.com/v1`). Future edits to frozen
-documents are limited to editorial corrections that do not change conforming
-behavior. The optional [Settlement Profile](/spec/v1/settlement) remains an Editor's
-Draft.
+The Core Protocol, its companion normative documents, and the optional
+[Settlement Profile](/spec/v1/settlement) are frozen as version 1 of the Takoform
+specification (`takoform.com/v1`). Future edits to frozen documents are limited
+to editorial corrections that do not change conforming behavior.
 
 | Part | Maturity |
 | --- | --- |
@@ -25,7 +24,7 @@ Draft.
 | [Core Protocol](/spec/v1/http) | Stable (frozen) |
 | [Authoring Contracts](/spec/v1/authoring) | Stable (frozen) |
 | [Considerations and References](/spec/v1/considerations) | Stable (frozen) |
-| [Settlement Profile](/spec/v1/settlement) | Editor's Draft |
+| [Settlement Profile](/spec/v1/settlement) | Stable (frozen) |
 | [Examples](/spec/v1/examples) | Informative |
 
 Pricing, billing, funding, usage ledgers, and exit protection are defined in

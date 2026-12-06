@@ -13,9 +13,9 @@ or central Form catalog.
 
 ## Specification
 
-The four Core normative documents in `spec/v1/` are frozen for version 1. The
-optional Settlement Profile remains an Editor's Draft. Their SHA-256 digests
-are tracked in [`spec/v1.freeze.json`](spec/v1.freeze.json).
+All five normative documents in `spec/v1/` are frozen for version 1, including
+the optional Settlement Profile. Their SHA-256 digests are tracked in
+[`spec/v1.freeze.json`](spec/v1.freeze.json).
 
 | Document | Scope | Authority |
 | --- | --- | --- |

@@ -7,7 +7,7 @@ sourceLanguage: "en"
 ---
 # Takoform v1: Settlement Profile
 
-Status: Editor's Draft, 2026-12-03. This document specifies the optional
+Status: Stable, 2026-12-06. This document specifies the optional
 Settlement Profile for Hosts that publish comparable prices, report current
 spend, accept bounded funding or ongoing commercial billing, and guarantee safe
 exit. The [Overview](/spec/v1/) defines the requirements language

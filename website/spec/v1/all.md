@@ -30,11 +30,10 @@ states the conformance requirements.
 
 ### Status of This Document {#overview-status-of-this-document}
 
-The Core Protocol and its companion normative documents are frozen as version 1
-of the Takoform specification (`takoform.com/v1`). Future edits to frozen
-documents are limited to editorial corrections that do not change conforming
-behavior. The optional [Settlement Profile](#part-settlement) remains an Editor's
-Draft.
+The Core Protocol, its companion normative documents, and the optional
+[Settlement Profile](#part-settlement) are frozen as version 1 of the Takoform
+specification (`takoform.com/v1`). Future edits to frozen documents are limited
+to editorial corrections that do not change conforming behavior.
 
 | Part | Maturity |
 | --- | --- |
@@ -42,7 +41,7 @@ Draft.
 | [Core Protocol](#part-http) | Stable (frozen) |
 | [Authoring Contracts](#part-authoring) | Stable (frozen) |
 | [Considerations and References](#part-considerations) | Stable (frozen) |
-| [Settlement Profile](#part-settlement) | Editor's Draft |
+| [Settlement Profile](#part-settlement) | Stable (frozen) |
 | [Examples](#part-examples) | Informative |
 
 Pricing, billing, funding, usage ledgers, and exit protection are defined in
@@ -1864,7 +1863,7 @@ This section is informative.
 
 ## Part V: Settlement Profile {#part-settlement}
 
-Status: Editor's Draft, 2026-12-03. This document specifies the optional
+Status: Stable, 2026-12-06. This document specifies the optional
 Settlement Profile for Hosts that publish comparable prices, report current
 spend, accept bounded funding or ongoing commercial billing, and guarantee safe
 exit. The [Overview](#part-overview) defines the requirements language
