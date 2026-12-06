@@ -150,7 +150,7 @@ function transformSinglePagePart(part, rawMarkdown) {
 export function renderSinglePageSpecification(rawByFile) {
   const frontmatter = [
     "---",
-    `title: "Takoform v1 — Complete Specification"`,
+    `title: "Takoform v1: Complete Specification"`,
     `description: "Complete single-page Takoform v1 (takoform.com/v1) specification combining Overview, Core Protocol, Authoring Contracts, Considerations, optional Settlement Profile, and Examples."`,
     `normative: true`,
     `canonicalSource: "spec/v1/"`,

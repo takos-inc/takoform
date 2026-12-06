@@ -50,7 +50,7 @@ describe("site mirror derivation", () => {
     ]);
 
     const output = renderSinglePageSpecification(rawByFile);
-    expect(output).toContain('title: "Takoform v1 — Complete Specification"');
+    expect(output).toContain('title: "Takoform v1: Complete Specification"');
     expect(output).toContain("singlePage: true");
     expect(output).toContain("outline: [2, 3]");
 
