@@ -1,12 +1,10 @@
 # Security policy
 
-## Report a vulnerability
+Report security vulnerabilities privately to **security@takos.jp** rather than
+opening a public issue. Keep details confidential until a fix is released.
 
-Report security issues privately to **security@takos.jp** rather than opening
-a public issue. Please keep the details private until the fix is complete.
+Include in your report:
 
-## Include in your report
-
-- The affected feature or component.
-- Steps to reproduce the issue.
-- The expected impact.
+- The affected file, specification section, or conformance component.
+- Steps to reproduce.
+- Expected impact.

@@ -26,7 +26,7 @@ served under `/_source/v1/*.md`:
 | <a href="/_source/v1/settlement.md" target="_blank" rel="noopener"><code>/_source/v1/settlement.md</code></a> | Optional (normative when enabled) |
 | <a href="/_source/v1/examples.md" target="_blank" rel="noopener"><code>/_source/v1/examples.md</code></a> | Informative |
 
-SHA-256 digests and draft or frozen status for the normative files are tracked
+SHA-256 digests and freeze status for all five normative files are tracked
 in `spec/v1.freeze.json` and verified by `bun run check:spec`.
 
 ## License
