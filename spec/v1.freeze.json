@@ -5,9 +5,10 @@
     {
       "path": "spec/v1/README.md",
       "status": "frozen",
-      "sha256": "sha256:0110106c7df95bd10b878039a80291fe0b5d86404493add359b76614e861d3c3",
+      "sha256": "sha256:2d7faf02b5d8ab4008a7cfb48e085f8570ef890a73d2cee5b413f39f730badcd",
       "history": [
-        "sha256:da08e44cb8800bcd50743ebf646cef75ddedb3786076944ea9449f3c49d83032"
+        "sha256:da08e44cb8800bcd50743ebf646cef75ddedb3786076944ea9449f3c49d83032",
+        "sha256:0110106c7df95bd10b878039a80291fe0b5d86404493add359b76614e861d3c3"
       ]
     },
     {
@@ -31,8 +32,10 @@
     {
       "path": "spec/v1/considerations.md",
       "status": "frozen",
-      "sha256": "sha256:66caf0503af8dcea956e055e4330db4f177a4bb199708a04ffd3f91cc4bc1f6a",
-      "history": []
+      "sha256": "sha256:905dec65b8cf9d53d9e7ab05fb71cf88b55355d4b998efedf2d6839bcde01c3c",
+      "history": [
+        "sha256:66caf0503af8dcea956e055e4330db4f177a4bb199708a04ffd3f91cc4bc1f6a"
+      ]
     }
   ]
 }
