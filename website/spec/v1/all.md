@@ -48,7 +48,7 @@ Pricing, billing, funding, usage ledgers, and exit protection are defined in
 the optional [Settlement Profile](#part-settlement).
 
 Editors: Takoform contributors.
-Repository and issue tracker: <https://github.com/tako0614/takoform>.
+Repository and issue tracker: <https://github.com/takos-inc/takoform>.
 
 This specification, including its examples and conformance tooling, is licensed
 under the Apache License, Version 2.0, which includes a patent license from
@@ -1771,7 +1771,7 @@ well-known URI suffix [RFC8615] and the `Expected-Generation` HTTP field
 | Field | Value |
 | --- | --- |
 | URI suffix | `takoform` |
-| Change controller | Takoform project (<https://github.com/tako0614/takoform>) |
+| Change controller | Takoform project (<https://github.com/takos-inc/takoform>) |
 | Specification document(s) | [Core Protocol, Section 2](#http-2-discovery) |
 | Status | `provisional` |
 | Related information | None |
@@ -1858,6 +1858,9 @@ This section is informative.
   reference tracking, pagination, and evaluation order.
 - 2026-12-06: Froze the Core Protocol, Overview and Conventions, Authoring
   Contracts, and Considerations and References for version 1.
+- 2026-12-14: Editorial correction updating repository and change-controller
+  URLs to <https://github.com/takos-inc/takoform> without changing conforming
+  behavior.
 
 ---
 

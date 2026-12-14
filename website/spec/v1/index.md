@@ -31,7 +31,7 @@ Pricing, billing, funding, usage ledgers, and exit protection are defined in
 the optional [Settlement Profile](/spec/v1/settlement).
 
 Editors: Takoform contributors.
-Repository and issue tracker: <https://github.com/tako0614/takoform>.
+Repository and issue tracker: <https://github.com/takos-inc/takoform>.
 
 This specification, including its examples and conformance tooling, is licensed
 under the Apache License, Version 2.0, which includes a patent license from
